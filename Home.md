@@ -4,6 +4,15 @@ Bienvenido a la wiki de Pokemon_scraper!
 
 _Programa que extrae la informacion referente a los Pokemons de la web [pokemondb](https://pokemondb.net/pokedex/all)_
 
+## Descripcion de los ficheros 🖇️
+
+* **.gitignore:** Archivo que indica a git que archivos no tiene que realizar el control de versiones (en nuestro caso los archivos relacionado con el entorno virtual)
+* **LICENSE:** Archivo de licencia donde se indica bajo que condiciones se puede utilizar los ficheros de este repositorio.
+* **README.md:** Archivo donde se indica informacion del proyecto y como ejecutar el proyecto
+* **main.py:** Arhivo que contiene el codigo fuente escrito en python con el web scraper.
+* **pokemon.csv:** Archivo con los valores extraidos de la web.
+* **requirements.txt:** Archivo que indica las librerias adicionales de python instaladas para que se ejecute correctamente el programa.
+
 ## Datos Obtenidos 📦
 
 * Name: Nombre del pokemon
