@@ -12,6 +12,7 @@ _Programa que extrae la informacion referente a los Pokemons de la web [pokemond
 * **main.py:** Arhivo que contiene el codigo fuente escrito en python con el web scraper.
 * **pokemon.csv:** Archivo con los valores extraidos de la web.
 * **requirements.txt:** Archivo que indica las librerias adicionales de python instaladas para que se ejecute correctamente el programa.
+* **robots.txt:** El archivo robots.txt indica a los buscadores que contenido queremos que sea reastreado y cual no.
 
 ## Datos Obtenidos 📦
 
