@@ -13,6 +13,7 @@ _Programa que extrae la informacion referente a los Pokemons de la web [pokemond
 * **pokemon.csv:** Archivo con los valores extraidos de la web.
 * **requirements.txt:** Archivo que indica las librerias adicionales de python instaladas para que se ejecute correctamente el programa.
 * **robots.txt:** El archivo robots.txt indica a los buscadores que contenido queremos que sea reastreado y cual no.
+* **Practica1-dlopezuj.pdf** Archivo que contiene la solución a las preguntas planteadas
 
 ## Datos Obtenidos 📦
 
@@ -25,18 +26,18 @@ _Programa que extrae la informacion referente a los Pokemons de la web [pokemond
 * Defense: Mide la habilidad de recibir ataques
 * Sp.Atk: Mide la fuerza de los movimientos (ataques especiales)
 * Sp.Def: Mide la habilidad de recibir ataques (ataques especiales)
-* Speed: Define que Pokemon hará el primer movimiento en la batalla
+* Speed: Define que Pokémon hará el primer movimiento en la batalla
 * Species: La especie a la que pertenece
 * Height: Altura
-* Weight: Perso
+* Weight: Peso
 * abilities: Habilidades
-* ev_yield: Valor de esfuerdo producido (effort value yield)
+* ev_yield: Valor de esfuerzo producido (effort value yield)
 * catch_rate: probablidad de atraparlo
 * base_friendship: Amistad base
 * base_experience: Experiencia base
-* growth_rate: valocidad de crecimiento
+* growth_rate: velocidad de crecimiento
 * eggs_groups: Grupos de huevos
-* gender_rate: porcentaje de genero
+* gender_rate: porcentaje de género
 * eggs_cycles_rate: ciclo de huevo hasta que eclosiona
 
 ## Autor ✒️
